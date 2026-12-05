@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">모닝브리퍼</string>
+    <string name="offline_message">인터넷 연결을 확인해 주세요</string>
+    <string name="retry">다시 시도</string>
+    <string name="channel_name">모닝 브리핑 알림</string>
+    <string name="channel_desc">새 모닝 브리핑이 올라오면 알려 줍니다.</string>
+    <string name="notif_title">오늘의 모닝 브리핑이 올라왔어요</string>
+</resources>

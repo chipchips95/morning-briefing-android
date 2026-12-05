@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 탁상 달력: 짙은 머리띠 + 흰 몸통 + 고리 두 개 + 날짜 칸. 108dp 캔버스의 가운데 안전 영역 안에 그립니다. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 몸통 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,37H70A5,5 0,0 1,75 42V71A5,5 0,0 1,70 76H38A5,5 0,0 1,33 71V42A5,5 0,0 1,38 37Z" />
+    <!-- 머리띠 -->
+    <path
+        android:fillColor="#101418"
+        android:pathData="M38,37H70A5,5 0,0 1,75 42V50H33V42A5,5 0,0 1,38 37Z" />
+    <!-- 테두리 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#101418"
+        android:strokeWidth="3"
+        android:pathData="M38,37H70A5,5 0,0 1,75 42V71A5,5 0,0 1,70 76H38A5,5 0,0 1,33 71V42A5,5 0,0 1,38 37Z" />
+    <!-- 고리 -->
+    <path
+        android:fillColor="#101418"
+        android:pathData="M43,30H48V42H43Z M60,30H65V42H60Z" />
+    <!-- 날짜 칸 -->
+    <path
+        android:fillColor="#101418"
+        android:pathData="M39.5,55h6v5h-6z M51,55h6v5h-6z M62.5,55h6v5h-6z M39.5,65h6v5h-6z M51,65h6v5h-6z" />
+    <path
+        android:fillColor="#FFD84A"
+        android:strokeColor="#101418"
+        android:strokeWidth="1.5"
+        android:pathData="M62.5,65h6v5h-6z" />
+</vector>

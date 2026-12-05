@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13+ 테마 아이콘용 단색 버전 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,37H70A5,5 0,0 1,75 42V50H33V42A5,5 0,0 1,38 37Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:pathData="M38,37H70A5,5 0,0 1,75 42V71A5,5 0,0 1,70 76H38A5,5 0,0 1,33 71V42A5,5 0,0 1,38 37Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,30H48V42H43Z M60,30H65V42H60Z M39.5,55h6v5h-6z M51,55h6v5h-6z M62.5,55h6v5h-6z M39.5,65h6v5h-6z M51,65h6v5h-6z M62.5,65h6v5h-6z" />
+</vector>
