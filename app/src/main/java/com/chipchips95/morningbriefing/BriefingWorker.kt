@@ -23,6 +23,9 @@ import java.net.URL
 import java.util.concurrent.TimeUnit
 
 /**
+ * (사용 중지) Firebase 푸시로 바뀌면서 더는 예약하지 않습니다. 이미 설치된 앱의 예약은 BrieferApp에서 cancel()로 지웁니다.
+ * 채널 id(CHANNEL_ID)는 푸시 알림에서도 그대로 씁니다.
+ *
  * 30분마다 data/index.json 의 가장 최근 날짜를 확인하고, 처음 보는 날짜면 알림을 띄웁니다.
  * 브리핑은 매일 아침 8시 30분쯤 올라오므로 그 뒤 첫 확인 때 알림이 뜹니다.
  */
@@ -111,6 +114,10 @@ class BriefingWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(c
         private const val PREFS = "briefing_worker"
         private const val KEY_LAST_SEEN = "last_seen_date"
         private const val WORK_NAME = "briefing-check"
+
+        fun cancel(ctx: Context) {
+            WorkManager.getInstance(ctx).cancelUniqueWork(WORK_NAME)
+        }
 
         fun schedule(ctx: Context) {
             val req = PeriodicWorkRequestBuilder<BriefingWorker>(30, TimeUnit.MINUTES)

@@ -6,4 +6,5 @@
     <string name="channel_name">모닝 브리핑 알림</string>
     <string name="channel_desc">새 모닝 브리핑이 올라오면 알려 줍니다.</string>
     <string name="notif_title">오늘의 모닝 브리핑이 올라왔어요</string>
+    <string name="notif_fallback">오늘의 브리핑을 확인해 보세요.</string>
 </resources>

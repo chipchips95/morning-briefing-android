@@ -13,6 +13,8 @@ class BrieferApp : Application() {
             NotificationManager.IMPORTANCE_DEFAULT
         ).apply { description = getString(R.string.channel_desc) }
         getSystemService(NotificationManager::class.java).createNotificationChannel(channel)
-        BriefingWorker.schedule(this)
+        // 알림은 이제 Firebase 푸시로 받습니다. 예전 30분 주기 확인 작업은 중복 알림이 나지 않게 끕니다.
+        BriefingWorker.cancel(this)
+        BriefingMessagingService.subscribe()
     }
 }

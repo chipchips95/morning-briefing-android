@@ -84,7 +84,6 @@ class MainActivity : ComponentActivity() {
         })
 
         maybeAskNotificationPermission()
-        BriefingWorker.schedule(this)
 
         load(startUrl(intent))
     }
