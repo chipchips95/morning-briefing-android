@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "234844750127",
+    "project_id": "morning-briefing-19b24",
+    "storage_bucket": "morning-briefing-19b24.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234844750127:android:205ffb05de15eb8feca1da",
+        "android_client_info": {
+          "package_name": "com.chipchips95.morningbriefing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpGDMxuYt2ib4WHktstY7EmEzMT6X8t0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234844750127:android:339e5910b20552f4eca1da",
+        "android_client_info": {
+          "package_name": "morning.briefer.debug"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpGDMxuYt2ib4WHktstY7EmEzMT6X8t0M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
